@@ -1,0 +1,2 @@
+# stm32_can_transmitAndReceive
+stm32的can收发实验。编程环境为VSCode插件。含有两个收发项目体现相互收发。
